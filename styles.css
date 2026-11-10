@@ -64,7 +64,7 @@ h3{font-size:var(--text-lg);font-weight:700}
 .nav__list a[aria-current="page"],.nav__list a:not(.btn):hover{color:#fff}.nav__list a[aria-current="page"]{font-weight:700}
 .nav__toggle{display:none;background:none;border:0;width:44px;height:44px;cursor:pointer;padding:10px}
 .nav__toggle span{display:block;height:2px;background:#fff;margin:6px 0;transition:transform .3s var(--ease),opacity .2s}
-@media (max-width:1220px){
+@media (max-width:1280px){
   .nav__toggle{display:block}
   .nav__list{position:fixed;inset:84px 0 auto 0;flex-direction:column;align-items:stretch;gap:0;background:#0e0e10;border-bottom:1px solid rgba(255,255,255,.1);padding:.5rem 1.25rem 1.25rem;transform:translateY(-8px);opacity:0;visibility:hidden;transition:opacity .25s,transform .25s var(--ease),visibility .25s;max-height:calc(100vh - 84px);overflow:auto}
   .nav.is-open .nav__list{opacity:1;visibility:visible;transform:none}
@@ -292,3 +292,11 @@ details p{color:#4a4d54;padding-bottom:1.3rem;max-width:70ch;margin:0}
 .form .choice{flex-wrap:nowrap;align-items:center}
 .form [hidden]{display:none!important}
 .form .choice>input{flex:0 0 auto;width:auto}
+
+/* Licensed-partner notice */
+.notice{background:var(--ink);color:#e9e6df;border-bottom:3px solid var(--red)}
+.notice__inner{display:flex;gap:1rem;align-items:flex-start;padding-block:1.1rem}
+.notice svg{flex:none;width:28px;height:28px;fill:none;stroke:var(--red);stroke-width:2;stroke-linecap:round;stroke-linejoin:round;margin-top:.1rem}
+.notice p{margin:0;font-size:var(--text-sm)}
+.notice strong{color:#fff}
+.footer__note{flex-basis:100%;opacity:.85}

@@ -36,7 +36,7 @@
   };
   if (params.get('type') === 'commercial') {
     form.customer.value = 'Commercial property owner / manager';
-    if (!params.get('service')) form.service.value = 'Commercial / flat roofing';
+    if (!params.get('service')) form.service.value = 'Commercial property work';
   }
   const pre = params.get('service');
   if (pre) { const opt = [...form.service.options].find(o => o.text.toLowerCase().includes(pre.toLowerCase())); if (opt) form.service.value = opt.value || opt.text; }
