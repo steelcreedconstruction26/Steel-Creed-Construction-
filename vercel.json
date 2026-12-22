@@ -1,1 +1,49 @@
-{"cleanUrls":true}
+{
+  "cleanUrls": true,
+  "redirects": [
+    {
+      "source": "/:path*",
+      "has": [
+        {
+          "type": "host",
+          "value": "www\\.steelcreedconstruction\\.com"
+        }
+      ],
+      "destination": "https://steelcreedconstruction.com/:path*",
+      "permanent": true
+    },
+    {
+      "source": "/:path*",
+      "has": [
+        {
+          "type": "host",
+          "value": "steelcreedroofing\\.com"
+        }
+      ],
+      "destination": "https://steelcreedconstruction.com/:path*",
+      "permanent": true
+    },
+    {
+      "source": "/:path*",
+      "has": [
+        {
+          "type": "host",
+          "value": "www\\.steelcreedroofing\\.com"
+        }
+      ],
+      "destination": "https://steelcreedconstruction.com/:path*",
+      "permanent": true
+    },
+    {
+      "source": "/:path*",
+      "has": [
+        {
+          "type": "host",
+          "value": "steel-creed-roofing\\.vercel\\.app"
+        }
+      ],
+      "destination": "https://steelcreedconstruction.com/:path*",
+      "permanent": true
+    }
+  ]
+}
