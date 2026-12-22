@@ -301,3 +301,14 @@ details p{color:#4a4d54;padding-bottom:1.3rem;max-width:70ch;margin:0}
 .notice p{margin:0;font-size:var(--text-sm)}
 .notice strong{color:#fff}
 .footer__note{flex-basis:100%;opacity:.85}
+
+/* Optional analytics notice and privacy page. Existing page layout is unchanged. */
+.analytics-notice[hidden]{display:none!important}
+.analytics-notice{position:fixed;inset:auto 1rem 1rem auto;z-index:75;width:min(430px,calc(100% - 2rem));padding:.95rem 1rem;background:var(--paper);color:var(--ink);border:1px solid var(--line);border-radius:var(--radius);box-shadow:0 8px 30px rgba(0,0,0,.22);font-size:var(--text-sm)}
+.analytics-notice p{margin:0 0 .7rem;line-height:1.45}
+.analytics-notice__actions{display:flex;flex-wrap:wrap;gap:.5rem}
+.analytics-notice__actions .btn{flex:1;padding:.65rem .8rem;min-height:44px;font-size:var(--text-xs)}
+.privacy-content{max-width:800px}
+.privacy-content h2{margin:2rem 0 .6rem;font-size:var(--text-xl)}
+.privacy-content .analytics-notice__actions{max-width:440px;margin:1rem 0}
+@media(max-width:760px){.analytics-notice{inset:auto .75rem 76px .75rem;width:auto}}
