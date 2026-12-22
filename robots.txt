@@ -1,0 +1,8 @@
+# Search discovery allowed; AI search is distinct from model training.
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: *
+Allow: /
+
+Sitemap: https://steelcreedconstruction.com/sitemap.xml
