@@ -86,6 +86,7 @@
       if (!res.ok || String(json.success) === 'false') throw new Error(json.message || 'send failed');
       [...form.children].forEach(c => { if (c !== ok) c.hidden = true; });
       ok.hidden = false; ok.focus();
+      window.dispatchEvent(new Event('steelcreed:lead-success'));
     } catch (x) {
       showErr("Sorry, your request didn't go through. Please try again, or " + fallback);
       btn.disabled = false; btn.textContent = label;
